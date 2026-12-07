@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050505">
+  <title>ASCII 3D — Character Lab</title>
+  <script>if (new URLSearchParams(location.search).get("embed") === "1") document.documentElement.classList.add("embed-mode");</script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="stage" aria-label="Visor interactivo de retrato ASCII tridimensional">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">[ ]</span><span>CHARACTER <i>•</i> LOOK</span></div>
+      <div class="status"><span class="status-dot"></span> RENDER ONLINE</div>
+    </header>
+
+    <nav class="tabs" aria-label="Secciones">
+      <button class="tab" type="button">Character</button>
+      <button class="tab active" type="button">Look</button>
+      <button class="tab" type="button">ASCII view</button>
+      <span class="tabs-spacer"></span>
+      <span class="version">BUILD 06.26</span>
+    </nav>
+
+    <section class="control-strip">
+      <div class="strip-label">RENDER MATERIAL</div>
+      <div class="swatches" aria-label="Paleta de caracteres">
+        <button class="swatch" type="button" data-palette="photo" title="Color original">RGB</button>
+        <button class="swatch" type="button" data-palette="mono" title="Blanco y negro">B&amp;W</button>
+        <button class="swatch" type="button" data-palette="cyan" title="Cian eléctrico">CYAN</button>
+        <button class="swatch" type="button" data-palette="green" title="Verde terminal">MATRIX</button>
+        <button class="swatch" type="button" data-palette="amber" title="Ámbar">AMBER</button>
+        <button class="swatch" type="button" data-palette="violet" title="Violeta">VIOLET</button>
+        <button class="swatch" type="button" data-palette="rose" title="Rosa neón">ROSE</button>
+        <button class="swatch" type="button" data-palette="ice" title="Azul hielo">ICE</button>
+        <button class="swatch selected" type="button" data-palette="game" title="Metal de videojuego">GAME</button>
+        <button class="swatch" type="button" data-palette="ember" title="Fuego y oro">EMBER</button>
+        <button class="swatch" type="button" data-palette="neon" title="Neón cambiante">NEON</button>
+        <button class="swatch" type="button" data-palette="spectrum" title="Espectro RGB animado">SPECTRUM</button>
+      </div>
+      <div class="strip-label density-label">DENSITY</div>
+      <input id="density" type="range" min="3" max="8" step="1" value="5" aria-label="Densidad de caracteres">
+      <output id="densityValue">5</output>
+    </section>
+
+    <section class="viewport-wrap">
+      <div class="viewport-heading"><span>PREVIEW / 3D CHARACTER</span><span id="viewState">INTERACTIVE</span></div>
+      <div class="viewport" id="viewport">
+        <canvas id="scene" width="854" height="994" aria-label="Retrato ASCII en RGB, vista frontal fija"></canvas>
+        <div class="scanline"></div>
+        <div class="corner tl"></div><div class="corner tr"></div>
+        <div class="corner bl"></div><div class="corner br"></div>
+        <div class="axis-label">X <b>·</b> Y <b>·</b> Z</div>
+        <div class="loading" id="loading">BUILDING HIGH-RES ASCII SURFACE...</div>
+      </div>
+      <div class="viewport-footer"><span>854 × 994 PX</span><span>DRAG: ROTATE <b>·</b> WHEEL: ZOOM</span><span id="pointCount">POINT CLOUD</span></div>
+    </section>
+
+    <section class="bottom-panel">
+      <div class="panel-title">MOVEMENT &amp; CAMERA</div>
+      <div class="actions">
+        <button class="action" id="autoBtn" type="button"><span class="action-icon">↻</span> AUTO ROTATE <small>OFF</small></button>
+        <button class="action" id="resetBtn" type="button"><span class="action-icon">⌖</span> RESET VIEW</button>
+        <button class="action" id="flipBtn" type="button"><span class="action-icon">⇄</span> FLIP</button>
+        <button class="action primary" id="glyphBtn" type="button"><span class="action-icon">✳</span> GLYPH FLOW <small>ON</small></button>
+        <button class="action primary" id="lightBtn" type="button"><span class="action-icon">✧</span> DYNAMIC LIGHT <small>ON</small></button>
+        <button class="action primary" id="energyBtn" type="button"><span class="action-icon">✺</span> ENERGY FX <small>ON</small></button>
+        <button class="action" id="themeBtn" type="button"><span class="action-icon">☼</span> LIGHT MODE <small>OFF</small></button>
+        <button class="action export-action" id="exportPngBtn" type="button"><span class="action-icon">⇩</span> EXPORT PNG</button>
+        <button class="action" id="recordBtn" type="button"><span class="action-icon">●</span> RECORD WEBM <small>READY</small></button>
+      </div>
+      <div class="sliders">
+        <label for="speed">ROTATION SPEED</label><input id="speed" type="range" min="1" max="10" value="3"><output id="speedValue">3</output>
+        <label for="depth">3D DEPTH</label><input id="depth" type="range" min="25" max="140" value="95"><output id="depthValue">95%</output>
+        <label for="contrast">ASCII CONTRAST</label><input id="contrast" type="range" min="70" max="155" value="115"><output id="contrastValue">115%</output>
+      </div>
+      <div class="hint"><span class="key">LMB</span> drag to rotate <span class="key">WHEEL</span> zoom <span class="key">SPACE</span> auto rotate <span class="key">R</span> reset · Move cursor to shift light</div>
+    </section>
+
+    <footer class="footer"><span>ASCII CHARACTER LAB</span><span>LIVE ASCII · PERFORMANCE FX · PNG / WEBM EXPORT</span><span>06 / 26</span></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,130 @@
+PROMPTS DE IMAGENES - GALERIA DE "CONTACTAME"
+=============================================
+
+ESPECIFICACIONES TECNICAS (validas para las 6)
+----------------------------------------------
+Proporcion ....... 3:4 vertical (--ar 3:4 en Midjourney)
+Resolucion ....... 1200 x 1600 px minimo (2x de lo que se muestra)
+Formato final .... WebP, calidad 80-85, menos de 200 KB
+Ruta ............. public/portfolio/
+Color de acento .. un solo azul electrico #2F55FF
+Sin .............. texto, logos, marcas de agua, personas, manos
+
+IMPORTANTE: en la galeria las imagenes aparecen con blur de 3 px hasta que
+pasas el cursor. Cada composicion lleva UN SOLO sujeto grande y claro, sin
+detalles pequenos.
+
+PROMPT NEGATIVO (si tu generador lo permite; si no, usalo como --no)
+--------------------------------------------------------------------
+text, letters, watermark, logo, people, hands, faces, cluttered background,
+bright colors, red, green, yellow, cartoon, illustration, 3D render look,
+oversaturated, flat lighting, low resolution
+
+
+=============================================
+1. REDES (Cisco Packet Tracer)
+Archivo: gal-redes.webp
+=============================================
+Minimalist cinematic product photography of a compact network switch with a
+row of glowing electric-blue port LEDs, black braided ethernet cables looping
+across a dark satin floor and entering the ports, low camera angle, matte
+black metal casing with fine ventilation holes, deep near-black background
+with a soft diagonal beam of cool light in the upper left, shallow depth of
+field, faint reflections of the blue LEDs on the floor, subtle volumetric
+haze, generous negative space in the upper half, moody and quiet,
+ultra-detailed, 35mm photograph, 3:4 vertical composition, no text, no logos,
+no people
+
+
+=============================================
+2. SERVIDORES / LINUX
+Archivo: gal-servidor.webp
+=============================================
+Minimalist cinematic photograph of a single black 1U rack server unit seen
+from a low angle in a dark empty room, one thin horizontal row of small blue
+status lights glowing on the front panel, bundles of dark cables fading into
+shadow behind it, matte black surfaces, deep near-black background, a faint
+cold rim light along the top edge of the chassis, soft reflections on a
+polished dark floor, fine dust particles in the air, shallow depth of field,
+large empty space above, moody and quiet, ultra-detailed, 35mm photograph,
+3:4 vertical composition, no text, no logos, no people
+
+
+=============================================
+3. SOFTWARE / CODIGO
+Archivo: gal-codigo.webp
+=============================================
+Minimalist cinematic product photography of a thin transparent glass panel
+standing upright on a dark matte surface, faint electric-blue lines of code
+and a small glowing cursor floating inside the glass, tiny water droplets
+scattered on the glass and the surface around it, deep near-black background
+with soft falloff, a single cool blue light as the only color, subtle rim
+light along the glass edge, long soft shadow on the floor, shallow depth of
+field, generous negative space, moody and quiet, ultra-detailed, 35mm
+photograph, 3:4 vertical composition, no readable text, no logos, no people
+
+
+=============================================
+4. CIBERSEGURIDAD
+Archivo: gal-seguridad.webp
+=============================================
+Minimalist cinematic product photography of a matte black padlock resting on
+a dark satin surface, a single thin electric-blue beam of light passing
+through the open shackle, faint wisps of smoke curling around the lock, deep
+near-black background, a hint of blue glow reflected on the polished body,
+close-up with shallow depth of field, soft reflections on the floor,
+generous negative space above, tense and quiet mood, ultra-detailed, 35mm
+photograph, 3:4 vertical composition, no text, no logos, no people
+
+
+=============================================
+5. BASES DE DATOS
+Archivo: gal-datos.webp
+=============================================
+Minimalist cinematic product photography of a vertical stack of five thin
+black metal discs floating in perfect alignment, a narrow band of electric-
+blue light glowing in the gap between each layer, matte black surfaces with
+subtle brushed texture, deep near-black background, soft reflection on a dark
+satin floor beneath, centered symmetrical composition, shallow depth of
+field, faint volumetric haze, calm and precise mood, ultra-detailed, 35mm
+photograph, 3:4 vertical composition, no text, no logos, no people
+
+
+=============================================
+6. DISENO / ADOBE, OFFICE, SIMIO
+Archivo: gal-diseno.webp
+=============================================
+Minimalist cinematic product photography of a black drawing tablet lying on a
+dark matte desk with a slim black stylus beside it, a single curved electric-
+blue light trail drawn across the tablet surface as if just sketched,
+isometric three-quarter angle, deep near-black background, soft rim light on
+the stylus tip, fine dust particles, shallow depth of field, reflections on
+the dark satin surface, generous negative space, moody and quiet,
+ultra-detailed, 35mm photograph, 3:4 vertical composition, no text, no logos,
+no people
+
+
+=============================================
+VARIANTE "FOTO DE PLANTILLA" (opcional, para mezclar 1 o 2 imagenes)
+=============================================
+Muted cinematic photograph of an empty minimalist room with a long diagonal
+shadow across a pale sage-green wall, warm brown tones, a single out-of-focus
+silhouette of a person walking by a laptop on a desk, soft grain, analog
+film look, 3:4 vertical, no text
+
+
+=============================================
+TU RETRATO (posicion 1)
+=============================================
+No lo generes con IA: mantén tu foto real (isauro-portrait.webp).
+Opcional: aplicar el efecto ASCII azul del hero para que combine con la serie.
+
+
+COMO USARLAS
+------------
+1. Genera las 6 en la MISMA sesion con el prompt tal cual, para que luz y
+   tono sean coherentes.
+2. Si un resultado sale muy claro, agrega al final: underexposed, low-key
+   lighting
+3. Pasa las rutas de los archivos y se colocan en la galeria de Contactame.
+   Con tu retrato son 6 espacios: 1 retrato + las 5 mejores de estas.
